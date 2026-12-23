@@ -8,7 +8,6 @@ theme:
 defaultContentLanguage: "en"
 defaultContentLanguageInSubdir: true
 
-cleandestinationdir: false
 publishdir: "public"
 staticdir: "static"
 disablehugogeneratorinject: true
@@ -52,7 +51,7 @@ menu:
         newTab: true
     - identifier: "contact"
       name: "ping me"
-      url: "/ping"
+      url: "/en/ping/"
     - identifier: "resume"
       name: "resume"
       url: "/assets/resume-leslie-alexandre-denis.pdf"
@@ -71,14 +70,14 @@ menu:
 
 languages:
   fr:
-    languageName: "French"
+    label: "French"
     menuMore: "plus..."
     readMore: "lire..."
     readOtherPosts: "Read other posts"
     missingContentMessage: "Page not found..."
     missingBackButtonLabel: "Back to home page"
   en:
-    languageName: "English"
+    label: "English"
     menuMore: "more..."
     readMore: "read more..."
     readOtherPosts: "+"

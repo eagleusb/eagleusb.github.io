@@ -9,4 +9,4 @@
 [submodule "themes/cloak-email"]
 	path = themes/cloak-email
 	url = https://github.com/martignoni/hugo-cloak-email.git
-	branch = master
+	branch = main

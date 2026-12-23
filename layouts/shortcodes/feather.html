@@ -2,11 +2,12 @@
 {{ $icon := .Get "icon" }}
 {{ $number := default 1 (.Get "number") }}
 {{ $filled := default 0 (.Get "filled") }}
-{{ $unfilled := default 5 (sub 5 (int $filled)) }}
 
 {{- if gt $number 1 }}
+<span class="skill-rating" role="img" aria-label="{{ $filled }} out of {{ $number }}">
 {{- range first $filled (seq $number) }}<i data-feather="{{ $icon }}" class="filled"></i>{{ end }}
 {{- range after $filled (seq $number) }}<i data-feather="{{ $icon }}"></i>{{ end }}
+</span>
 {{- else }}
 <i data-feather="{{ $icon }}"></i>
 {{- end }}

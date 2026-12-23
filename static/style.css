@@ -11,3 +11,97 @@ th {
 .filled {
   fill: currentColor;
 }
+
+.skill-rating {
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.skill-rating svg {
+  width: clamp(1rem, 5.5vw, 24px);
+  height: auto;
+}
+
+@media (max-width: 480px) {
+  .index-content :is(th, td) {
+    padding-inline: 5px;
+  }
+}
+
+.index-content ul:has(.contact-link) {
+  list-style: none;
+  margin: 0;
+}
+
+.contact-link {
+  display: grid;
+  grid-template-columns: 12ch 1fr;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.4rem;
+  text-decoration: none;
+}
+
+.contact-link strong {
+  color: var(--foreground);
+}
+
+.contact-link span {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  overflow-wrap: anywhere;
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.index-content pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.menu--mobile .menu__dropdown {
+  width: max-content;
+  max-width: calc(100vw - 40px);
+  top: 100%;
+}
+
+.menu--mobile .menu__trigger,
+.menu--mobile .menu__dropdown a {
+  min-height: 44px;
+  align-content: center;
+  align-items: center;
+}
+
+.footer .copyright span {
+  white-space: normal;
+}
+
+@media (max-width: 32rem) {
+  .index-content blockquote {
+    padding: 1rem 0 1rem 1.25rem;
+  }
+
+  .contact-link {
+    grid-template-columns: 1fr;
+  }
+
+  .post-date {
+    text-wrap: balance;
+  }
+
+  .post-meta > * {
+    display: block;
+  }
+
+  .post-meta > *:not(:first-child)::before {
+    content: none;
+  }
+}
+
+.post-content a[href^="mailto:"] {
+  display: inline-block;
+  padding-block: 0.65rem;
+}

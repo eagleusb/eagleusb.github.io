@@ -1,6 +1,6 @@
-# {{< feather icon="coffee" >}} Hello World
+# {{< feather icon="coffee" >}} Hello, World!
 
-My internet homeplace, where you can find more details about me.
+Welcome to my corner of the internet.
 
 ## Overview
 
@@ -21,27 +21,27 @@ var (
 )
 
 func main() {
- fmt.Printf("I'm %s@%s trying to be the best %s each day", name, currentCompany, currentRole)
+ fmt.Printf("I'm %s at %s. Every day, I try to be a better %s.", name, currentCompany, currentRole)
 }
 ```
 
 ## Contact
 
-> You can reach me on these various platforms.
-> - :: GitHub :: {{< link "github.com/eagleusb" "https://github.com/eagleusb" >}}
-> - :: LinkedIn :: {{< link "linkedin.com/in/lesliealexandredenis" "https://www.linkedin.com/in/lesliealexandredenis/" >}}
-> - :: Bsky :: {{< link "bsky.app/profile/foobar.eagleusb.com" "https://bsky.app/profile/foobar.eagleusb.com" >}}
-> - :: Malt :: {{< link "malt.fr/profile/lesliealexandredenis" "https://www.malt.fr/profile/lesliealexandredenis" >}}
-> - :: Blog :: {{< link "leaf.eagleusb.com" "https://leaf.eagleusb.com/" >}}
-> - :: Blog (old) :: {{< link "write.as/grumpycat" "https://write.as/grumpycat" >}}
+> Here’s where you can find me online.
+> - {{< contact "GitHub" "@eagleusb" "https://github.com/eagleusb" >}}
+> - {{< contact "LinkedIn" "Leslie-Alexandre Denis" "https://www.linkedin.com/in/lesliealexandredenis/" >}}
+> - {{< contact "Bluesky" "@foobar.eagleusb.com" "https://bsky.app/profile/foobar.eagleusb.com" >}}
+> - {{< contact "Malt" "Leslie-Alexandre Denis" "https://www.malt.fr/profile/lesliealexandredenis" >}}
+> - {{< contact "Blog" "leaf.eagleusb.com" "https://leaf.eagleusb.com/" >}}
+> - {{< contact "Blog (old)" "write.as/grumpycat" "https://write.as/grumpycat" >}}
 
 ## Skills
 
-> Over the past 15+ years, I've tackled diverse engineering and team challenges, conducting research, experimentation, and delivering solutions across the entire technology stack; from low-level networking and systems to orchestrating large-scale infrastructure. My work spans performant CI/CD pipelines, automation frameworks, data...
-> 
-> I believe that true seniority lies in clearly defining the problem, timeline, and complexity before considering specific tools. The approach matters more than the technology itself.
-> 
-> However, recognizing that the industry often emphasizes tools and years of experience, I've included a technology overview below. Please note this list isn't exhaustive, and I acknowledge the table format could use improvement :)
+> For more than 15 years, I've worked with teams to research, test, and implement solutions across the technology stack, from low-level networking and systems to large-scale infrastructure orchestration. My work has also covered high-performance CI/CD pipelines, automation frameworks, and data.
+>
+> To me, seniority means asking the right questions before choosing tools. What problem are we solving? How complex is it? How much time do we have?
+>
+> Here's a snapshot of my experience. More filled hearts mean more experience.
 
 | Technology                       | Experience (0-5)                             |
 |----------------------------------|----------------------------------------------|
@@ -76,7 +76,7 @@ func main() {
 | GitHub Actions                   | {{< feather icon=heart number=5 filled=5 >}} |
 | GitLab CI                        | {{< feather icon=heart number=5 filled=5 >}} |
 | Jenkins                          | {{< feather icon=heart number=5 filled=2 >}} |
-| ArgoCD                           | {{< feather icon=heart number=5 filled=5 >}} |
+| Argo CD                          | {{< feather icon=heart number=5 filled=5 >}} |
 | {{< feather icon=minus >}}       | {{< feather icon=minus >}}                   |
 | Grafana                          | {{< feather icon=heart number=5 filled=5 >}} |
 | Prometheus                       | {{< feather icon=heart number=5 filled=3 >}} |
@@ -87,11 +87,11 @@ func main() {
 | Python                           | {{< feather icon=heart number=5 filled=3 >}} |
 | Ruby                             | {{< feather icon=heart number=5 filled=2 >}} |
 | Go                               | {{< feather icon=heart number=5 filled=3 >}} |
-| NodeJs                           | {{< feather icon=heart number=5 filled=3 >}} |
+| Node.js                          | {{< feather icon=heart number=5 filled=3 >}} |
 | Shell                            | {{< feather icon=heart number=5 filled=5 >}} |
 | {{< feather icon=minus >}}       | {{< feather icon=minus >}}                   |
 | Reactive Autoscaling             | {{< feather icon=heart number=5 filled=4 >}} |
-| High Performance Computing       | {{< feather icon=heart number=5 filled=5 >}} |
+| High-Performance Computing       | {{< feather icon=heart number=5 filled=5 >}} |
 | Systems Design                   | {{< feather icon=heart number=5 filled=5 >}} |
 | Agile Project Management         | {{< feather icon=heart number=5 filled=5 >}} |
 | {{< feather icon=minus >}}       | {{< feather icon=minus >}}                   |
@@ -104,4 +104,4 @@ func main() {
 | (Distributed) Storage            | {{< feather icon=heart number=5 filled=5 >}} |
 
 <!-- markdownlint-disable-next-line MD034 -->
-{{< link "more about work experiences..." "https://www.linkedin.com/in/lesliealexandredenis/" >}}
+{{< link "More about my work experience on LinkedIn" "https://www.linkedin.com/in/lesliealexandredenis/" >}}
